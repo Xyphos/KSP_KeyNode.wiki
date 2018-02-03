@@ -60,7 +60,8 @@ If your current orbit is hyperbolic, doesn't have an apoapsis, or if **RIGHT SHI
 This is useful for orbital rendezvous prior to docking.
 
 
-* **KEYPAD 5** will create an **INTERCEPT COURSE CORRECTION** Maneuver Node. _NumLock **MUST** be turned on_!  
+* **KEYPAD 5** will create an **INTERCEPT COURSE CORRECTION** Maneuver Node.  
+_NumLock **MUST** be turned on_!  
 This is useful if your orbit doesn't intercept your target closely.
 
 
