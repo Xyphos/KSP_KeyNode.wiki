@@ -1,36 +1,71 @@
-KeyNode for Kerbal Space Program allows the player to manipulate maneuver nodes using the number pad on their keyboards.
+**KeyNode** for [Kerbal Space Program](http://kerbalspaceprogram.com) allows the player to manipulate Maneuver Nodes in Map View using the number pad on their keyboards, or create and execute Maneuver Nodes if [MechJeb](https://github.com/MuMech/MechJeb2) is also installed. (See below for [MechJeb](https://github.com/MuMech/MechJeb2) keys)  
+> * The Vessel must be in flight, with the Map View displayed in order for this mod to work.  
+> * [MechJeb](https://github.com/MuMech/MechJeb2) is not required, but recommended.
 
 ***
-The RIGHT ALT, RIGHT CTRL and RIGHT SHIFT keys are used to control the DELTA AMOUNT;
-* Holding none of these keys will default DELTA to 1.
-* Holding RIGHT CTRL will set DELTA to 10.
-* Holding RIGHT SHIFT will set DELTA to 100.
-* Holding both RIGHT CTRL and RIGHT SHIFT will set DELTA to 1000.
+The **KEYPAD MULTIPLY** (asterisk, star, etc) key will Time-Warp to **SOI Transition**, if possible.  
+If your Vessel would eject from a Celestial Body or encounter another, this feature will Time-Warp to the **SOI Transition.
 
 ***
-However, RIGHT ALT is used for smaller adjustments;
-* Holding RIGHT ALT will set DELTA to 0.1
-* Holding RIGHT ALT and RIGHT CTRL will set DELTA to 0.01
-* Holding RIGHT ALT and RIGHT SHIFT will set DELTA to 0.001
-* Holding RIGHT ALT, RIGHT CTRL and RIGHT SHIFT will set DELTA to 0.0001
+The **BACKSPACE** key is used to delete nodes, _but **RIGHT SHIFT** is required as a safety precaution_;
+* Holding **RIGHT SHIFT** and pressing **BACKSPACE** will delete the _LAST_ Maneuver Node created.
+* Holding **RIGHT CONTROL**, **RIGHT SHIFT** and pressing **BACKSPACE** will delete _ALL_ maneuver nodes.
 
 ***
-After DELTA is set, you can use the following keys to alter your node:
-* KEYPAD_1 will subtract PROGRADE by the DELTA amount. (increases retrograde)
-* KEYPAD_2 will subtract NORMAL by the DELTA amount. (increase anti-normal)
-* KEYPAD_3 will subtract TIME by the DELTA amount.
-* KEYPAD_4 will subtract RADIAL by the DELTA amount. (increase radial-in)
-* KEYPAD_5 is reserved, serves no purpose yet.
-* KEYPAD_6 will add RADIAL by the DELTA amount.
-* KEYPAD_7 will add PROGRADE by the DELTA amount.
-* KEYPAD_8 will add NORMAL by the DELTA amount.
-* KEYPAD_9 will add TIME by the DELTA amount.
+The **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** keys are used to control the _DELTA_ AMOUNT;
+* Holding _none_ of these keys will default _DELTA_ to **1**.
+* Holding **RIGHT CTRL** will set _DELTA_ to **10**.
+* Holding **RIGHT SHIFT** will set _DELTA_ to **100**.
+* Holding _both_ **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **1000**.
 
 ***
-Additionally, there are keys that alter your node's TIME by whole orbital periods;
-These keys DO NOT use the DELTA modifiers.
-* KEYPAD_PLUS will add an ORBIT to your node's TIME.
-* KEYPAD_MINUS will subtract an ORBIT from your node's TIME, if able.
+However, **RIGHT ALT** key is used for smaller adjustments;
+* Holding **RIGHT ALT** will set _DELTA_ to **0.1**
+* Holding **RIGHT ALT** and **RIGHT CTRL** will set _DELTA_ to **0.01**
+* Holding **RIGHT ALT** and **RIGHT SHIFT** will set _DELTA_ to **0.001**
+* Holding **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **0.0001**
 
 ***
-NOTE: MechJeb support is planned for future updates, to allow common maneuvers to be created and executed with a press of a key.
+After _DELTA_ is set, you can use the following keys to alter your node:
+* **NUMPAD 1** will _subtract_ **PROGRADE** by the _DELTA_ amount. (increases retrograde)
+* **NUMPAD 2** will _subtract_ **NORMAL** by the _DELTA_ amount. (increase anti-normal)
+* **NUMPAD 3** will _subtract_ **TIME** by the _DELTA_ amount, in seconds.
+* **NUMPAD 4** will _subtract_ **RADIAL** by the _DELTA_ amount. (increase radial-in)
+* **NUMPAD 5** _is reserved, serves no purpose yet_.
+* **NUMPAD 6** will _add_ **RADIAL** by the _DELTA_ amount.
+* **NUMPAD 7** will _add_ **PROGRADE** by the _DELTA_ amount.
+* **NUMPAD 8** will _add_ **NORMAL** by the _DELTA_ amount.
+* **NUMPAD 9** will _add_ **TIME** by the _DELTA_ amount, in seconds.
+
+***
+Additionally, there are keys that alter your Maneuver Node's **TIME** by whole orbital periods;  
+These keys **DO NOT** use the _DELTA_ modifiers.
+* **NUMPAD PLUS** will _add_ an **ORBIT** to your Maneuver Node's **TIME**.
+* **NUMPAD MINUS** will _subtract_ an **ORBIT** from your Maneuver Node's **TIME**, if able;  
+it'll never subtract past the current time.
+
+***
+# MechJeb Integration
+As of v1.0, seamless [MechJeb](https://github.com/MuMech/MechJeb2) integration was added, so common maneuvers and/or operations can be performed without requiring [MechJeb](https://github.com/MuMech/MechJeb2)'s GUI to be visible or interaction.
+* **KEYPAD ENTER** will cause [MechJeb](https://github.com/MuMech/MechJeb2) to execute the _NEXT_ Maneuver Node.  
+If **RIGHT SHIFT** is held down, [MechJeb](https://github.com/MuMech/MechJeb2) will execute _ALL_ Maneuver Nodes instead.
+
+
+* **KEYPAD 0** will create a **CIRCULARIZATION** Maneuver Node.  
+By default, The Maneuver Node will be placed at your current orbit's **APOAPSIS**, if possible.  
+If your current orbit is hyperbolic, doesn't have an apoapsis, or if **RIGHT SHIFT** is held down, the Maneuver Node will be placed at your current orbit's **PERIAPSIS** instead.
+
+
+* **KEYPAD PERIOD** will create a **MATCH TARGET VELOCITY** Maneuver Node.  
+This is useful for orbital rendezvous prior to docking.
+
+
+* **KEYPAD 5** will create an **INTERCEPT COURSE CORRECTION** Maneuver Node. _NumLock **MUST** be turned on_!  
+This is useful if your orbit doesn't intercept your target closely.
+
+
+* **KEYPAD DIVIDE** will create a **TRANSFER** Maneuver Node.  
+Advanced Porkchop Transfers are not supported currently, but will be added in a future release.  
+By default, a **Hohmann Transfer** Maneuver Node will be created, if possible.  
+Your Vessel and Target must be in the same **Sphere of Influence**  
+Holding **RIGHT SHIFT** will create a **RETURN FROM MOON** Maneuver Node, if possible.
