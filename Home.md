@@ -10,7 +10,7 @@ The **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** keys are used to control t
 * Holding _both_ **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **1000 m/s**.
 
 ***
-However, **RIGHT ALT** key is used for smaller adjustments;
+However, the **RIGHT ALT** key is used for smaller adjustments;
 * Holding **RIGHT ALT** will set _DELTA_ to **0.1 m/s**
 * Holding **RIGHT ALT** and **RIGHT CTRL** will set _DELTA_ to **0.01 m/s**
 * Holding **RIGHT ALT** and **RIGHT SHIFT** will set _DELTA_ to **0.001 m/s**
