@@ -3,15 +3,6 @@
 > * [MechJeb](https://github.com/MuMech/MechJeb2) is not required, but recommended.
 
 ***
-The **KEYPAD MULTIPLY** (asterisk, star, etc) key will Time-Warp to **SOI Transition**, if possible.  
-If your Vessel would eject from a Celestial Body or encounter another, this feature will Time-Warp to the **SOI Transition**.
-
-***
-The **BACKSPACE** key is used to delete nodes, _but **RIGHT SHIFT** is required as a safety precaution_;
-* Holding **RIGHT SHIFT** and pressing **BACKSPACE** will delete the _LAST_ Maneuver Node created.
-* Holding **RIGHT CTRL**, **RIGHT SHIFT** and pressing **BACKSPACE** will delete _ALL_ maneuver nodes.
-
-***
 The **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** keys are used to control the _DELTA_ AMOUNT;
 * Holding _none_ of these keys will default _DELTA_ to **1**.
 * Holding **RIGHT CTRL** will set _DELTA_ to **10**.
@@ -43,6 +34,15 @@ These keys **DO NOT** use the _DELTA_ modifiers.
 * **NUMPAD PLUS** will _add_ an **ORBIT** to your Maneuver Node's **TIME**.
 * **NUMPAD MINUS** will _subtract_ an **ORBIT** from your Maneuver Node's **TIME**, if able;  
 it'll never subtract past the current time.
+
+***
+The **KEYPAD MULTIPLY** (asterisk, star, etc) key will Time-Warp to **SOI Transition**, if possible.  
+If your Vessel would eject from a Celestial Body or encounter another, this feature will Time-Warp to the **SOI Transition**.
+
+***
+The **BACKSPACE** key is used to delete nodes, _but **RIGHT SHIFT** is required as a safety precaution_;
+* Holding **RIGHT SHIFT** and pressing **BACKSPACE** will delete the _LAST_ Maneuver Node created.
+* Holding **RIGHT CTRL**, **RIGHT SHIFT** and pressing **BACKSPACE** will delete _ALL_ maneuver nodes.
 
 ***
 # MechJeb Integration
