@@ -4,17 +4,17 @@
 
 ***
 The **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** keys are used to control the _DELTA_ AMOUNT;
-* Holding _none_ of these keys will default _DELTA_ to **1**.
-* Holding **RIGHT CTRL** will set _DELTA_ to **10**.
-* Holding **RIGHT SHIFT** will set _DELTA_ to **100**.
-* Holding _both_ **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **1000**.
+* Holding _none_ of these keys will default _DELTA_ to **1 m/s**.
+* Holding **RIGHT CTRL** will set _DELTA_ to **10 m/s**.
+* Holding **RIGHT SHIFT** will set _DELTA_ to **100 m/s**.
+* Holding _both_ **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **1000 m/s**.
 
 ***
 However, **RIGHT ALT** key is used for smaller adjustments;
-* Holding **RIGHT ALT** will set _DELTA_ to **0.1**
-* Holding **RIGHT ALT** and **RIGHT CTRL** will set _DELTA_ to **0.01**
-* Holding **RIGHT ALT** and **RIGHT SHIFT** will set _DELTA_ to **0.001**
-* Holding **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **0.0001**
+* Holding **RIGHT ALT** will set _DELTA_ to **0.1 m/s**
+* Holding **RIGHT ALT** and **RIGHT CTRL** will set _DELTA_ to **0.01 m/s**
+* Holding **RIGHT ALT** and **RIGHT SHIFT** will set _DELTA_ to **0.001 m/s**
+* Holding **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **0.0001 m/s**
 
 ***
 After _DELTA_ is set, you can use the following keys to alter your Maneuver Node:
