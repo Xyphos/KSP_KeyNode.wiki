@@ -4,12 +4,12 @@
 
 ***
 The **KEYPAD MULTIPLY** (asterisk, star, etc) key will Time-Warp to **SOI Transition**, if possible.  
-If your Vessel would eject from a Celestial Body or encounter another, this feature will Time-Warp to the **SOI Transition.
+If your Vessel would eject from a Celestial Body or encounter another, this feature will Time-Warp to the **SOI Transition**.
 
 ***
 The **BACKSPACE** key is used to delete nodes, _but **RIGHT SHIFT** is required as a safety precaution_;
 * Holding **RIGHT SHIFT** and pressing **BACKSPACE** will delete the _LAST_ Maneuver Node created.
-* Holding **RIGHT CONTROL**, **RIGHT SHIFT** and pressing **BACKSPACE** will delete _ALL_ maneuver nodes.
+* Holding **RIGHT CTRL**, **RIGHT SHIFT** and pressing **BACKSPACE** will delete _ALL_ maneuver nodes.
 
 ***
 The **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** keys are used to control the _DELTA_ AMOUNT;
@@ -26,12 +26,12 @@ However, **RIGHT ALT** key is used for smaller adjustments;
 * Holding **RIGHT ALT**, **RIGHT CTRL** and **RIGHT SHIFT** will set _DELTA_ to **0.0001**
 
 ***
-After _DELTA_ is set, you can use the following keys to alter your node:
+After _DELTA_ is set, you can use the following keys to alter your Maneuver Node:
 * **NUMPAD 1** will _subtract_ **PROGRADE** by the _DELTA_ amount. (increases retrograde)
 * **NUMPAD 2** will _subtract_ **NORMAL** by the _DELTA_ amount. (increase anti-normal)
 * **NUMPAD 3** will _subtract_ **TIME** by the _DELTA_ amount, in seconds.
 * **NUMPAD 4** will _subtract_ **RADIAL** by the _DELTA_ amount. (increase radial-in)
-* **NUMPAD 5** _is reserved, serves no purpose yet_.
+* **NUMPAD 5** _is reserved, see [MechJeb](https://github.com/MuMech/MechJeb2) Integration below_.
 * **NUMPAD 6** will _add_ **RADIAL** by the _DELTA_ amount.
 * **NUMPAD 7** will _add_ **PROGRADE** by the _DELTA_ amount.
 * **NUMPAD 8** will _add_ **NORMAL** by the _DELTA_ amount.
@@ -46,7 +46,7 @@ it'll never subtract past the current time.
 
 ***
 # MechJeb Integration
-As of v1.0, seamless [MechJeb](https://github.com/MuMech/MechJeb2) integration was added, so common maneuvers and/or operations can be performed without requiring [MechJeb](https://github.com/MuMech/MechJeb2)'s GUI to be visible or interaction.
+As of v1.0, seamless [MechJeb](https://github.com/MuMech/MechJeb2) integration was added, so common maneuvers and/or operations can be performed without requiring [MechJeb](https://github.com/MuMech/MechJeb2)'s GUI to be visible or interacted with.
 * **KEYPAD ENTER** will cause [MechJeb](https://github.com/MuMech/MechJeb2) to execute the _NEXT_ Maneuver Node.  
 If **RIGHT SHIFT** is held down, [MechJeb](https://github.com/MuMech/MechJeb2) will execute _ALL_ Maneuver Nodes instead.
 
