@@ -66,7 +66,7 @@ This is useful if your orbit doesn't intercept your target closely.
 
 
 * **KEYPAD DIVIDE** will create a **TRANSFER** Maneuver Node.  
-Advanced Porkchop Transfers are not supported currently, but will be added in a future release.  
+--> _Advanced Porkchop Transfers are not supported currently, but will be added in a future release_.  
 By default, a **Hohmann Transfer** Maneuver Node will be created, if possible.  
-Your Vessel and Target must be in the same **Sphere of Influence**  
-Holding **RIGHT SHIFT** will create a **RETURN FROM MOON** Maneuver Node, if possible.
+--> _Your Vessel and Target must be in the same **Sphere of Influence**_ for Hohmann Transfer. 
+Holding **RIGHT SHIFT** and pressing **KEYPAD DIVIDE** will create a **RETURN FROM MOON** Maneuver Node, if possible.
