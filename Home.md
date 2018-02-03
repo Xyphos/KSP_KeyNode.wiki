@@ -1,5 +1,5 @@
 **KeyNode** for [Kerbal Space Program](http://kerbalspaceprogram.com) allows the player to manipulate Maneuver Nodes in Map View using the number pad on their keyboards, or create and execute Maneuver Nodes if [MechJeb](https://github.com/MuMech/MechJeb2) is also installed. (See below for [MechJeb](https://github.com/MuMech/MechJeb2) keys)  
-> * The Vessel must be in flight, with the Map View displayed in order for this mod to work.  
+> * The Vessel must be in flight, with the Map View displayed, and time can not be in a Time Warp, in order for this mod to work.  
 > * [MechJeb](https://github.com/MuMech/MechJeb2) is not required, but recommended.
 
 ***
