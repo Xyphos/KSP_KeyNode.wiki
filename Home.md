@@ -58,6 +58,7 @@ If your current orbit is hyperbolic, doesn't have an apoapsis, or if **RIGHT SHI
 
 
 * **KEYPAD PERIOD** will create a **MATCH TARGET VELOCITY** Maneuver Node.  
+The Maneuver Node will be created at the closest approach distance to the target.  
 This is useful for orbital rendezvous prior to docking.
 
 
