@@ -48,7 +48,8 @@ The **BACKSPACE** key is used to delete nodes, _but **RIGHT SHIFT** is required 
 # MechJeb Integration
 As of v1.0, seamless [MechJeb](https://github.com/MuMech/MechJeb2) integration was added, so common maneuvers and/or operations can be performed without requiring [MechJeb](https://github.com/MuMech/MechJeb2)'s GUI to be visible or interacted with.
 * **KEYPAD ENTER** will cause [MechJeb](https://github.com/MuMech/MechJeb2) to execute the _NEXT_ Maneuver Node.  
-If **RIGHT SHIFT** is held down, [MechJeb](https://github.com/MuMech/MechJeb2) will execute _ALL_ Maneuver Nodes instead.
+If **RIGHT SHIFT** is held down, [MechJeb](https://github.com/MuMech/MechJeb2) will execute _ALL_ Maneuver Nodes instead.  
+If MechJeb is already executing a Maneuver Node and **KEYPAD ENTER** is pressed, MechJeb will abort the Maneuver Node's execution.
 
 
 * **KEYPAD 0** will create a **CIRCULARIZATION** Maneuver Node.  
