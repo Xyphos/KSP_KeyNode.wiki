@@ -65,7 +65,7 @@ _NumLock **MUST** be turned on_!
 This is useful if your orbit doesn't intercept your target closely.
 
 
-* **KEYPAD DIVIDE** will create a **TRANSFER** Maneuver Node.  
+* **KEYPAD DIVIDE** (slash) will create a **TRANSFER** Maneuver Node.  
 --> _Advanced Porkchop Transfers are not supported currently, but will be added in a future release_.  
 By default, a **Hohmann Transfer** Maneuver Node will be created, if possible.  
 --> _Your Vessel and Target must be in the same **Sphere of Influence**_ for Hohmann Transfer. 
